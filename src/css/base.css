@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  color: whitesmoke;
+  font-family: 'Roboto', sans-serif;
+}
+
+#root {
+  background: linear-gradient(to bottom, #647ba5, #17173b);
+}
+
+.g-container {
+  padding-inline: 2rem;
+}

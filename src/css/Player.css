@@ -1,0 +1,9 @@
+#player {
+  border-left: 1px solid lightblue;
+  padding-block: 1rem;
+  width: 50%;
+
+  display: grid;
+  gap: 3rem;
+  grid-template-rows: 300px 1fr 1fr 1fr;
+}

@@ -1,0 +1,13 @@
+.song-name {
+  display: flex;
+  flex-direction: column;
+}
+
+.song-name .album {
+  font-size: 0.8rem;
+}
+
+.song-name .name {
+  font-size: 0.6rem;
+  color: lightgray;
+}

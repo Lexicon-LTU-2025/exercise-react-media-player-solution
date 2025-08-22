@@ -1,0 +1,17 @@
+.song {
+  padding-block: 0.5rem;
+
+  display: grid;
+  grid-template-columns: 3rem 1fr 2rem;
+  align-items: center;
+  gap: 1rem;
+}
+
+.song:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.song .icon {
+  justify-self: end;
+}
